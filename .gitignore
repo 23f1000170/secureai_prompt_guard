@@ -1,0 +1,22 @@
+# Virtual Environment
+.env/
+venv/
+__pycache__/
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+security.log
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
