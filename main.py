@@ -3,6 +3,8 @@ import re
 import logging
 from datetime import datetime
 from flask_cors import CORS
+import os
+
 
 app = Flask(__name__)
 CORS(app)
@@ -89,7 +91,8 @@ def validate():
             "confidence": 0.8
         }), 500
 
-
-
 if __name__ == "__main__":
-    app.run(host="127.0.0.0", port=5000)
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)
+
+
