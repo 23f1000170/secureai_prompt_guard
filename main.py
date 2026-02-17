@@ -10,7 +10,6 @@ CORS(app)
 
 # Setup logging
 logging.basicConfig(
-    filename="security.log",
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
@@ -93,4 +92,4 @@ def validate():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(host="127.0.0.0", port=5000)
